@@ -1,0 +1,20 @@
+[project]
+name = "qwen-cli"
+version = "0.0.1"
+description = "Simple CLI tool for communication with Qwen and other Hugging Face models"
+authors = [{ name = "Sergei Litvinov", email = "admin@plunkzy.com" }]
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "huggingface_hub>=0.22.0",
+    "python-dotenv>=1.0.0",
+    "rich>=13.0.0",
+]
+
+[project.scripts]
+qwen-cli = "qwen_cli.cli:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
